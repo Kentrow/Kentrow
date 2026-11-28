@@ -2,7 +2,7 @@
 
 # Hi, I'm Quentin
 
-**Observability, automation & network engineer** located in France
+**Network, automation & observability engineer** · France
 
 I build open source tools that make infrastructure visible.
 
@@ -48,6 +48,6 @@ By day, I help teams see what their networks and systems are actually doing. On 
 ## Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,py,grafana,prometheus,ansible,terraform,docker,kubernetes,linux,gitlab&theme=dark">
-  <img alt="Go, TypeScript, Python, Grafana, Prometheus, Ansible, Terraform, Docker, Kubernetes, Linux, GitLab" src="https://skillicons.dev/icons?i=go,ts,py,grafana,prometheus,ansible,terraform,docker,kubernetes,linux,gitlab&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cgrafana%2Cprometheus%2Cansible%2Cterraform%2Cdocker%2Ckubernetes%2Clinux%2Cgitlab&theme=dark">
+  <img alt="Go, TypeScript, Python, Grafana, Prometheus, Ansible, Terraform, Docker, Kubernetes, Linux, GitLab" src="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cgrafana%2Cprometheus%2Cansible%2Cterraform%2Cdocker%2Ckubernetes%2Clinux%2Cgitlab&theme=light">
 </picture>
